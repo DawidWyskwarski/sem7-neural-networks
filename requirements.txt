@@ -79,3 +79,6 @@ triton==3.9.0
 typing_extensions==4.16.0
 ucimlrepo==0.0.7
 wcwidth==0.9.1
+names-dataset==3.3.1
+torchao==0.13.0
+torchtune==0.6.1
